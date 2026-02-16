@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <a href="dashboard.html" class="btn btn-sm btn-secondary mb-3">← Back to Dashboard</a>
+        <div class="row">
+            <div class="col-md-5">
+                <div class="card p-4">
+                    <h4>Register New Child</h4>
+                    <input type="text" id="childName" class="form-control mb-2" placeholder="Full Name">
+                    <input type="number" id="childAge" class="form-control mb-2" placeholder="Age">
+                    <input type="text" id="childSchool" class="form-control mb-3" placeholder="School/Grade">
+                    <button onclick="saveChild()" class="btn btn-primary w-100">Save Profile</button>
+                </div>
+            </div>
+            <div class="col-md-7">
+                <h4>Registered Children</h4>
+                <div id="childList"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
